@@ -1,0 +1,13 @@
+show_id,type,title,director,country,release_year,rating,duration,listed_in
+s1,Movie,Inception,Christopher Nolan,USA,2010,PG-13,148 min,Sci-Fi
+s2,TV Show,Stranger Things,,USA,2016,TV-14,4 Seasons,Drama
+s3,Movie,3 Idiots,Rajkumar Hirani,India,2009,PG-13,170 min,Comedy
+s4,Movie,Interstellar,Christopher Nolan,USA,2014,PG-13,169 min,Sci-Fi
+s5,TV Show,Sacred Games,,India,2018,TV-MA,2 Seasons,Crime
+s6,Movie,Dangal,Nitesh Tiwari,India,2016,PG,161 min,Drama
+s7,Movie,The Dark Knight,Christopher Nolan,USA,2008,PG-13,152 min,Action
+s8,TV Show,Money Heist,,Spain,2017,TV-MA,5 Seasons,Crime
+s9,Movie,Avengers: Endgame,Anthony Russo,USA,2019,PG-13,181 min,Action
+s10,Movie,Baahubali,S.S. Rajamouli,India,2015,PG-13,159 min,Action
+s11,TV Show,Friends,,USA,1994,TV-14,10 Seasons,Comedy
+s12,Movie,RRR,S.S. Rajamouli,India,2022,PG-13,182 min,Action
